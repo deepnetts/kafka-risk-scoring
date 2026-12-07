@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+<rect width="760" height="300" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<text x="380" y="30" font-size="18" font-weight="700" text-anchor="middle">Default probability from the network → risk band from the business</text>
+<g stroke-width="1.6">
+<rect x="40" y="110" width="68" height="56" fill="#e7f3eb" stroke="#16a34a"/>
+<rect x="108" y="110" width="102" height="56" fill="#f7eee2" stroke="#d97706"/>
+<rect x="210" y="110" width="510" height="56" fill="#fde8e8" stroke="#dc2626"/>
+</g>
+<g font-size="16" font-weight="700" text-anchor="middle"><text x="74" y="144">LOW</text><text x="159" y="144">MEDIUM</text><text x="465" y="144">HIGH</text></g>
+<g font-size="13" fill="#475569" text-anchor="middle"><text x="40" y="186">0</text><text x="108" y="186">0.10</text><text x="210" y="186">0.25</text><text x="720" y="186">1</text></g>
+<g stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"><path d="M108 104 V172"/><path d="M210 104 V172"/></g>
+<g stroke="#171717" stroke-width="1.5"><path d="M48 110 V82"/><path d="M152 110 V82"/><path d="M619 110 V82"/></g>
+<g font-size="14" text-anchor="middle"><text x="48" y="74">1%</text><text x="152" y="74">16%</text><text x="619" y="74">85%</text></g>
+<g font-size="14" fill="#475569" text-anchor="start">
+<text x="40" y="226"><tspan font-weight="700" fill="#15803d">1%</tspan>  income €55,000 · loan €8,000 · debt 10% · cards 20% · no late payments</text>
+<text x="40" y="252"><tspan font-weight="700" fill="#b45309">16%</tspan>  the same applicant with cards 85% used and 2 late payments</text>
+<text x="40" y="278"><tspan font-weight="700" fill="#b91c1c">85%</tspan>  income €30,000 · loan €14,000 · 60 months · debt 45% · cards 90% · 3 late payments</text>
+</g>
+</g></svg>

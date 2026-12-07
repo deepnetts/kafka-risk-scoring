@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380">
+<rect width="700" height="380" fill="white"/>
+<g stroke="#cbd5e1" stroke-width="0.8">
+<path d="M190 40 L350 40 M190 40 L350 87 M190 40 L350 134 M190 40 L350 181 M190 40 L350 228 M190 40 L350 275 M190 40 L350 322"/>
+<path d="M190 80 L350 40 M190 80 L350 87 M190 80 L350 134 M190 80 L350 181 M190 80 L350 228 M190 80 L350 275 M190 80 L350 322"/>
+<path d="M190 120 L350 40 M190 120 L350 87 M190 120 L350 134 M190 120 L350 181 M190 120 L350 228 M190 120 L350 275 M190 120 L350 322"/>
+<path d="M190 160 L350 40 M190 160 L350 87 M190 160 L350 134 M190 160 L350 181 M190 160 L350 228 M190 160 L350 275 M190 160 L350 322"/>
+<path d="M190 200 L350 40 M190 200 L350 87 M190 200 L350 134 M190 200 L350 181 M190 200 L350 228 M190 200 L350 275 M190 200 L350 322"/>
+<path d="M190 240 L350 40 M190 240 L350 87 M190 240 L350 134 M190 240 L350 181 M190 240 L350 228 M190 240 L350 275 M190 240 L350 322"/>
+<path d="M190 280 L350 40 M190 280 L350 87 M190 280 L350 134 M190 280 L350 181 M190 280 L350 228 M190 280 L350 275 M190 280 L350 322"/>
+<path d="M190 320 L350 40 M190 320 L350 87 M190 320 L350 134 M190 320 L350 181 M190 320 L350 228 M190 320 L350 275 M190 320 L350 322"/>
+<path d="M350 40 L510 140 M350 40 L510 220 M350 87 L510 140 M350 87 L510 220 M350 134 L510 140 M350 134 L510 220 M350 181 L510 140 M350 181 L510 220 M350 228 L510 140 M350 228 L510 220 M350 275 L510 140 M350 275 L510 220 M350 322 L510 140 M350 322 L510 220"/>
+</g>
+<g stroke-width="1.6">
+<g fill="#e8eef9" stroke="#2563eb"><circle cx="190" cy="40" r="13"/><circle cx="190" cy="80" r="13"/><circle cx="190" cy="120" r="13"/><circle cx="190" cy="160" r="13"/><circle cx="190" cy="200" r="13"/><circle cx="190" cy="240" r="13"/><circle cx="190" cy="280" r="13"/><circle cx="190" cy="320" r="13"/></g>
+<g fill="#f7eee2" stroke="#d97706"><circle cx="350" cy="40" r="13"/><circle cx="350" cy="87" r="13"/><circle cx="350" cy="134" r="13"/><circle cx="350" cy="181" r="13"/><circle cx="350" cy="228" r="13"/><circle cx="350" cy="275" r="13"/><circle cx="350" cy="322" r="13"/></g>
+<g fill="#e7f3eb" stroke="#16a34a"><circle cx="510" cy="140" r="15"/><circle cx="510" cy="220" r="15"/></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<g font-size="14" text-anchor="end"><text x="168" y="45">log(1 + annualIncome)</text><text x="168" y="85">log(1 + loanAmount)</text><text x="168" y="125">loanTermMonths</text><text x="168" y="165">debtToIncome</text><text x="168" y="205">creditUtilization</text><text x="168" y="245">creditHistoryYears</text><text x="168" y="285">employmentYears</text><text x="168" y="325">latePaymentsLast2Years</text></g>
+<g font-size="14" text-anchor="start"><text x="534" y="145">repaid</text><text x="534" y="225">defaulted</text></g>
+<text x="350" y="364" font-size="13" text-anchor="middle" fill="#475569">16 hidden neurons (7 shown)</text>
+<g font-size="15" font-weight="700" text-anchor="middle"><text x="190" y="16">8 inputs</text><text x="350" y="16">16 · Tanh</text><text x="510" y="100">2 · Softmax</text></g>
+</g></svg>
